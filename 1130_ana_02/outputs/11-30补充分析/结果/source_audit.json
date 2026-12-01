@@ -1,0 +1,142 @@
+{
+  "25": {
+    "meter": {
+      "path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-25测试数据_raw\\1125-72meter-power-record.csv",
+      "whole_file_rows": 399551,
+      "malformed_rows": 3,
+      "target_numeric_invalid_rows": 0,
+      "nul_removed_in_memory": 10410,
+      "target_rows_before_aggregation": 50564,
+      "target_rows_after_aggregation": 50564,
+      "duplicate_timestamp_groups": 0,
+      "duplicate_rows_removed_by_aggregation": 0,
+      "time_min": "2026-11-25T09:57:16",
+      "time_max": "2026-11-25T23:59:59"
+    },
+    "meter_path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-25测试数据_raw\\1125-72meter-power-record.csv"
+  },
+  "26": {
+    "meter": {
+      "path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-25测试数据_raw\\1125-72meter-power-record.csv",
+      "whole_file_rows": 399551,
+      "malformed_rows": 3,
+      "target_numeric_invalid_rows": 0,
+      "nul_removed_in_memory": 10410,
+      "target_rows_before_aggregation": 75638,
+      "target_rows_after_aggregation": 75638,
+      "duplicate_timestamp_groups": 0,
+      "duplicate_rows_removed_by_aggregation": 0,
+      "time_min": "2026-11-26T00:00:00",
+      "time_max": "2026-11-26T21:00:37"
+    },
+    "meter_path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-25测试数据_raw\\1125-72meter-power-record.csv"
+  },
+  "27": {
+    "meter": {
+      "path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-25测试数据_raw\\1125-72meter-power-record.csv",
+      "whole_file_rows": 399551,
+      "malformed_rows": 3,
+      "target_numeric_invalid_rows": 0,
+      "nul_removed_in_memory": 10410,
+      "target_rows_before_aggregation": 20261,
+      "target_rows_after_aggregation": 20261,
+      "duplicate_timestamp_groups": 0,
+      "duplicate_rows_removed_by_aggregation": 0,
+      "time_min": "2026-11-27T09:41:38",
+      "time_max": "2026-11-27T15:19:18"
+    },
+    "meter_path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-25测试数据_raw\\1125-72meter-power-record.csv",
+    "current_path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-27测试数据_raw\\1127ems.bms_261127152647.csv",
+    "single_path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-27测试数据_raw\\1127ems.bmsSingle_261127152734.csv",
+    "liquid_path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-27测试数据_raw\\1127曲线.csv",
+    "current_rows": 20720,
+    "bms": {
+      "path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-27测试数据_raw\\1127ems.bmsSingle_261127152734.csv",
+      "usable_rows": 20745,
+      "invalid_array_rows": 0,
+      "rows_with_less_than_140_valid": 0,
+      "pack_rows_with_less_than_28_valid": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "time_min_local": "2026-11-27T09:41:38.167458063",
+      "time_max_local": "2026-11-27T15:27:22.138148062",
+      "temperature_min_c": 17.000000000000004,
+      "temperature_max_c": 42.00000000000001
+    },
+    "liquid": {
+      "path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-27测试数据_raw\\1127曲线.csv",
+      "rows": 489178,
+      "time_min": "2026-11-27T09:47:19.859900",
+      "time_max": "2026-11-27T15:18:23.665400",
+      "missing": {
+        "ambient_c": 0,
+        "water_in_c": 1,
+        "water_out_c": 2,
+        "compressor_rpm": 12,
+        "battery_pump_request_pct": 13,
+        "fan1_request_pct": 16,
+        "fan2_request_pct": 14,
+        "pcs_pump_actual_feedback": 17
+      }
+    },
+    "rpm_seconds": 19729
+  },
+  "30": {
+    "meter": {
+      "path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-30测试数据_raw\\1130meter-power-record.csv",
+      "whole_file_rows": 658043,
+      "malformed_rows": 3,
+      "target_numeric_invalid_rows": 0,
+      "nul_removed_in_memory": 10410,
+      "target_rows_before_aggregation": 54451,
+      "target_rows_after_aggregation": 54451,
+      "duplicate_timestamp_groups": 0,
+      "duplicate_rows_removed_by_aggregation": 0,
+      "time_min": "2026-11-30T00:00:00",
+      "time_max": "2026-11-30T15:07:30"
+    },
+    "meter_path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-30测试数据_raw\\1130meter-power-record.csv",
+    "current_path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-30测试数据_raw\\1130ems.bms_261130151115.csv",
+    "single_path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-30测试数据_raw\\1130ems.bmsSingle_261130151036.csv",
+    "liquid_path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-30测试数据_raw\\1130曲线.csv",
+    "current_rows": 20996,
+    "bms": {
+      "path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-30测试数据_raw\\1130ems.bmsSingle_261130151036.csv",
+      "usable_rows": 20996,
+      "invalid_array_rows": 0,
+      "rows_with_less_than_140_valid": 0,
+      "pack_rows_with_less_than_28_valid": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "time_min_local": "2026-11-30T09:20:00.137528923",
+      "time_max_local": "2026-11-30T15:09:59.137451764",
+      "temperature_min_c": 22.000000000000004,
+      "temperature_max_c": 43.00000000000001
+    },
+    "liquid": {
+      "path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-30测试数据_raw\\1130曲线.csv",
+      "rows": 476964,
+      "time_min": "2026-11-30T09:38:17.640900",
+      "time_max": "2026-11-30T15:03:58.964200",
+      "missing": {
+        "ambient_c": 0,
+        "water_in_c": 1,
+        "water_out_c": 2,
+        "compressor_rpm": 12,
+        "battery_pump_request_pct": 13,
+        "fan1_request_pct": 16,
+        "fan2_request_pct": 14,
+        "pcs_pump_actual_feedback": 17
+      }
+    },
+    "rpm_seconds": 19309
+  }
+}

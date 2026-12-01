@@ -1,0 +1,22 @@
+{
+  "stages": 11,
+  "cooling_days": 3,
+  "rpm_second_rows": {
+    "26": 36549,
+    "27": 19729
+  },
+  "source_sha256": {
+    "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-25测试数据_raw\\1125-72meter-power-record.csv": "15b0fedebadb3aa8dc4548f43d83aaadb25b091d1515119ec8bbae6fc1223988",
+    "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-25测试数据_raw\\1125.csv": "2a5a6b3d996b6bfc393f66920e0ed8da5e9ee40a06cebea6670f735377ee9968",
+    "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-25测试数据_raw\\1125ems.bms_261127152059.csv": "40a456ec797e3ce9abbc7ff966cb005f52c2b9d9b52a467a4534f3eb1ff63c1e",
+    "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-25测试数据_raw\\1125ems.bmsSingle_261127152311.csv": "51b46f9c79ac74a55284355f9b3dd6d147c41722ee3d80b061899b0889f1e731",
+    "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-26测试数据_raw\\1126ems.bms_261127152600.csv": "1625634d018c84e8d4391c7e0c81cb64ac9f9c2b2f729d63b442492186b821c2",
+    "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-26测试数据_raw\\1126ems.bmsSingle_261127152523.csv": "e78cc6421e0db5ab14019ac35638d3eb2e0b948148b1ff1769ab9ff15ae875eb",
+    "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-26测试数据_raw\\1126曲线.csv": "6f2925754cc52832cdccccafc78b70332f914e5e25a9bcec8f110f9c86332032",
+    "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-27测试数据_raw\\1127ems.bms_261127152647.csv": "bb352d0cfa3fb3ecf5141d27362ee5881b9c1ea12f4bd751e6a56f256ddd204e",
+    "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-27测试数据_raw\\1127ems.bmsSingle_261127152734.csv": "885d911ca13752f8f3351b44a12d662a762ad16afa450744b9d75306640d9138",
+    "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-27测试数据_raw\\1127曲线.csv": "551408bbc58c118782220a39e884912f2a6c57039cd5fb12d8eb63c6ce5db8b5"
+  },
+  "png_signature_and_dimensions_ok": true,
+  "csv_readback_ok": true
+}

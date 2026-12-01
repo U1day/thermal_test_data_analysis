@@ -1,0 +1,30 @@
+{
+  "stage_rows": 11,
+  "endpoint_counts": {
+    "区间内达到": 6,
+    "下次充放电前未达到": 4,
+    "温度记录结束前未达到": 1
+  },
+  "daily_final_max_c": {
+    "2026-11-25": 29,
+    "2026-11-26": 20,
+    "2026-11-27": 31
+  },
+  "plots": {
+    "25": {
+      "rpm_seconds": 12079,
+      "largest_sample_gap_s": 3598
+    },
+    "26": {
+      "rpm_seconds": 36549,
+      "largest_sample_gap_s": 949
+    },
+    "27": {
+      "rpm_seconds": 19729,
+      "largest_sample_gap_s": 4
+    }
+  },
+  "all_source_sha256_unchanged": true,
+  "png_svg_readback_ok": true,
+  "temperature_boundary_checks_ok": true
+}

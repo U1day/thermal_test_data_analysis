@@ -1,0 +1,175 @@
+{
+  "status": "passed",
+  "csv": {
+    "path": "D:\\AI_Battery_Thermal\\thermal\\1120_ana_01\\outputs\\分析2\\分析2_三天十二阶段指标总表.csv",
+    "bytes": 22923,
+    "rows": 12,
+    "columns": 131
+  },
+  "markdown": {
+    "bytes": 21072,
+    "required_tokens": 14,
+    "sections": {
+      "基本信息、阶段能量与覆盖": {
+        "rows": 12,
+        "columns": 14
+      },
+      "边界取值证据": {
+        "rows": 12,
+        "columns": 22
+      },
+      "阶段开始热状态": {
+        "rows": 12,
+        "columns": 13
+      },
+      "阶段热响应与能量进度温度": {
+        "rows": 12,
+        "columns": 18
+      },
+      "四分段升温速率": {
+        "rows": 12,
+        "columns": 10
+      },
+      "进水与进出水温差": {
+        "rows": 12,
+        "columns": 22
+      },
+      "四分段压缩机响应": {
+        "rows": 12,
+        "columns": 15
+      },
+      "四分段液冷功率与耗电": {
+        "rows": 12,
+        "columns": 18
+      },
+      "阶段能耗强度与转速同步关系": {
+        "rows": 12,
+        "columns": 8
+      }
+    },
+    "csv_columns_displayed": 116,
+    "csv_columns_intentionally_hidden": [
+      "post_stage_temperature_coverage_pct",
+      "q1_temperature_valid_samples",
+      "q2_temperature_valid_samples",
+      "q3_temperature_valid_samples",
+      "q4_temperature_valid_samples",
+      "q1_compressor_coverage_pct",
+      "q2_compressor_coverage_pct",
+      "q3_compressor_coverage_pct",
+      "q4_compressor_coverage_pct",
+      "q1_liquid_power_coverage_pct",
+      "q2_liquid_power_coverage_pct",
+      "q3_liquid_power_coverage_pct",
+      "q4_liquid_power_coverage_pct",
+      "rpm_liquid_pair_coverage_pct",
+      "rpm_aux_pair_coverage_pct"
+    ],
+    "markdown_only_derived_columns": [
+      "start_aux_minus_liquid_power_kw"
+    ]
+  },
+  "numeric_ranges": {
+    "coverage_min_pct": 0.0,
+    "coverage_max_pct": 100.0,
+    "storage_energy_min_kwh": 249.15624999999997,
+    "storage_energy_max_kwh": 284.42875,
+    "liquid_energy_min_kwh": 1.297717708333333,
+    "liquid_energy_max_kwh": 2.8429811111111114,
+    "quarter_batt_inlet_min_c": 21.84939799672668,
+    "quarter_batt_inlet_max_c": 23.70950544930176,
+    "quarter_batt_outlet_min_c": 22.06441574668675,
+    "quarter_batt_outlet_max_c": 24.24811720908102
+  },
+  "t4_missing_tail": {
+    "temperature_end_boundary_method": "unavailable_long_gap",
+    "temperature_end_nearest_offset_s": -224.0,
+    "temperature_coverage_pct": 96.97624190064796,
+    "missing_fields_verified": [
+      "delta_end_start_cell_mean_c",
+      "delta_end_start_cell_max_c",
+      "p100_cell_max_c",
+      "p100_cell_mean_c",
+      "post_stage_cell_max_peak_c",
+      "post_stage_peak_lag_s"
+    ]
+  },
+  "existing_energy_baseline": {
+    "stages_compared": 12,
+    "max_storage_energy_abs_difference_kwh": 5.684341886080802e-14,
+    "max_liquid_energy_abs_difference_kwh": 4.440892098500626e-16
+  },
+  "quarter_closure": {
+    "duration_gap_min_s": 3.0,
+    "duration_gap_max_s": 4.0,
+    "liquid_energy_gap_min_kwh": 0.0006658333333335875,
+    "liquid_energy_gap_max_kwh": 0.0012886805555556435,
+    "reason": "四分点落在相邻原始秒级样本之间；各Q只使用区间内原始样本，不跨边界虚构样本"
+  },
+  "source_hashes": {
+    "matched": 12,
+    "total": 12,
+    "files": [
+      {
+        "file": "T2_20261118101333.csv",
+        "exists": true,
+        "matches_audit": true
+      },
+      {
+        "file": "T2ems.bms_261119120642.csv",
+        "exists": true,
+        "matches_audit": true
+      },
+      {
+        "file": "T2ems.bmsSingle_261119115945.csv",
+        "exists": true,
+        "matches_audit": true
+      },
+      {
+        "file": "T2meter-power-record.csv",
+        "exists": true,
+        "matches_audit": true
+      },
+      {
+        "file": "T3_20261119094935.csv",
+        "exists": true,
+        "matches_audit": true
+      },
+      {
+        "file": "T3ems.bms_261119181426.csv",
+        "exists": true,
+        "matches_audit": true
+      },
+      {
+        "file": "T3ems.bmsSingle_261119181259.csv",
+        "exists": true,
+        "matches_audit": true
+      },
+      {
+        "file": "T3meter-power-record.csv",
+        "exists": true,
+        "matches_audit": true
+      },
+      {
+        "file": "T4_20261120095628.csv",
+        "exists": true,
+        "matches_audit": true
+      },
+      {
+        "file": "T4ems.bms_261120182441.csv",
+        "exists": true,
+        "matches_audit": true
+      },
+      {
+        "file": "T4ems.bmsSingle_261120182324.csv",
+        "exists": true,
+        "matches_audit": true
+      },
+      {
+        "file": "T4meter-power-record.csv",
+        "exists": true,
+        "matches_audit": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "definition": {
+    "timezone": "Asia/Shanghai",
+    "alignment_tolerance_seconds": 0.6,
+    "energy_progress": "instantaneous absolute storage power integrated with original timestamps; not measured SOC",
+    "liquid_consumption": "max(-liquid_power_kw, 0) integrated with original timestamps",
+    "observable_auxiliary_power": "max(ac_power_kw, 0) + max(-liquid_power_kw, 0)"
+  },
+  "days": {
+    "T2": {
+      "audit": {
+        "code": "T2",
+        "date": "2026-11-18",
+        "meter": {
+          "path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-18测试数据_raw\\T2meter-power-record.csv",
+          "whole_file_rows": 139295,
+          "malformed_rows": 2,
+          "target_numeric_invalid_rows": 0,
+          "nul_removed_in_memory": 7870,
+          "target_rows_before_aggregation": 29986,
+          "target_rows_after_aggregation": 29986,
+          "duplicate_timestamp_groups": 0,
+          "duplicate_rows_removed_by_aggregation": 0,
+          "time_min": "2026-11-18T10:09:24",
+          "time_max": "2026-11-18T18:29:09"
+        },
+        "bms_single": {
+          "path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-18测试数据_raw\\T2ems.bmsSingle_261119115945.csv",
+          "usable_rows": 30000,
+          "invalid_array_rows": 0,
+          "rows_with_less_than_140_valid": 0,
+          "pack_rows_with_less_than_28_valid": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "time_min_local": "2026-11-18T10:20:00.586074936",
+          "time_max_local": "2026-11-18T18:39:59.587485294",
+          "temperature_min_c": 24.000000000000004,
+          "temperature_max_c": 44.00000000000001
+        },
+        "liquid": {
+          "path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-18测试数据_raw\\T2_20261118101333.csv",
+          "rows": 722174,
+          "time_min": "2026-11-18T10:13:35.956900",
+          "time_max": "2026-11-18T18:25:21.520000",
+          "missing": {
+            "ambient_c": 0,
+            "water_in_c": 1,
+            "water_out_c": 2,
+            "compressor_rpm": 12,
+            "battery_pump_request_pct": 13,
+            "fan1_request_pct": 16,
+            "fan2_request_pct": 14,
+            "pcs_pump_actual_feedback": 17
+          }
+        },
+        "alignment": {
+          "tolerance_seconds": 0.6,
+          "rows": 29986,
+          "temperature_unmatched": 636,
+          "liquid_unmatched": 747
+        }
+      },
+      "stages": {
+        "discharge1": {
+          "label": "第一次放电",
+          "kind": "discharge",
+          "cycle": 1,
+          "start": "2026-11-18T10:19:43",
+          "end": "2026-11-18T12:10:28",
+          "samples": 6646,
+          "storage_abs_integral_kwh": 249.15624999999994,
+          "storage_forward_counter_delta_kwh": 0.0,
+          "liquid_consume_integral_kwh": 1.5839527777777778,
+          "temperature_unmatched": 17,
+          "liquid_unmatched": 67
+        },
+        "charge1": {
+          "label": "第一次充电",
+          "kind": "charge",
+          "cycle": 1,
+          "start": "2026-11-18T12:11:17",
+          "end": "2026-11-18T14:14:47",
+          "samples": 7411,
+          "storage_abs_integral_kwh": 283.97041666666667,
+          "storage_forward_counter_delta_kwh": 300.0,
+          "liquid_consume_integral_kwh": 2.6729831944444444,
+          "temperature_unmatched": 0,
+          "liquid_unmatched": 73
+        },
+        "discharge2": {
+          "label": "第二次放电",
+          "kind": "discharge",
+          "cycle": 2,
+          "start": "2026-11-18T14:15:03",
+          "end": "2026-11-18T16:06:38",
+          "samples": 6696,
+          "storage_abs_integral_kwh": 251.0195833333333,
+          "storage_forward_counter_delta_kwh": 0.0,
+          "liquid_consume_integral_kwh": 2.5160844444444446,
+          "temperature_unmatched": 0,
+          "liquid_unmatched": 45
+        },
+        "charge2": {
+          "label": "第二次充电",
+          "kind": "charge",
+          "cycle": 2,
+          "start": "2026-11-18T16:21:23",
+          "end": "2026-11-18T18:25:05",
+          "samples": 7423,
+          "storage_abs_integral_kwh": 284.42875,
+          "storage_forward_counter_delta_kwh": 270.0,
+          "liquid_consume_integral_kwh": 2.8429811111111114,
+          "temperature_unmatched": 0,
+          "liquid_unmatched": 70
+        }
+      }
+    },
+    "T3": {
+      "audit": {
+        "code": "T3",
+        "date": "2026-11-19",
+        "meter": {
+          "path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-19测试数据_raw\\T3meter-power-record.csv",
+          "whole_file_rows": 176930,
+          "malformed_rows": 2,
+          "target_numeric_invalid_rows": 0,
+          "nul_removed_in_memory": 8416,
+          "target_rows_before_aggregation": 30173,
+          "target_rows_after_aggregation": 28312,
+          "duplicate_timestamp_groups": 1861,
+          "duplicate_rows_removed_by_aggregation": 1861,
+          "time_min": "2026-11-19T09:47:48",
+          "time_max": "2026-11-19T18:10:40"
+        },
+        "bms_single": {
+          "path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-19测试数据_raw\\T3ems.bmsSingle_261119181259.csv",
+          "usable_rows": 30132,
+          "invalid_array_rows": 0,
+          "rows_with_less_than_140_valid": 0,
+          "pack_rows_with_less_than_28_valid": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "time_min_local": "2026-11-19T09:47:48.019910469",
+          "time_max_local": "2026-11-19T18:09:59.007352369",
+          "temperature_min_c": 21.000000000000004,
+          "temperature_max_c": 44.00000000000001
+        },
+        "liquid": {
+          "path": "D:\\AI_Battery_Thermal\\thermal\\data\\26-11-19测试数据_raw\\T3_20261119094935.csv",
+          "rows": 730828,
+          "time_min": "2026-11-19T09:49:37.561200",
+          "time_max": "2026-11-19T18:06:26.268400",
+          "missing": {
+            "ambient_c": 0,
+            "water_in_c": 1,
+            "water_out_c": 2,
+            "compressor_rpm": 12,
+            "battery_pump_request_pct": 13,
+            "fan1_request_pct": 16,
+            "fan2_request_pct": 14,
+            "pcs_pump_actual_feedback": 17
+          }
+        },
+        "alignment": {
+          "tolerance_seconds": 0.6,
+          "rows": 28312,
+          "temperature_unmatched": 39,
+          "liquid_unmatched": 560
+        }
+      },
+      "stages": {
+        "discharge1": {
+          "label": "第一次放电",
+          "kind": "discharge",
+          "cycle": 1,
+          "start": "2026-11-19T09:50:39",
+          "end": "2026-11-19T11:41:31",
+          "samples": 6269,
+          "storage_abs_integral_kwh": 249.38874999999996,
+          "storage_forward_counter_delta_kwh": 0.0,
+          "liquid_consume_integral_kwh": 1.2977177083333333,
+          "temperature_unmatched": 0,
+          "liquid_unmatched": 35
+        },
+        "charge1": {
+          "label": "第一次充电",
+          "kind": "charge",
+          "cycle": 1,
+          "start": "2026-11-19T11:56:13",
+          "end": "2026-11-19T13:59:39",
+          "samples": 6958,
+          "storage_abs_integral_kwh": 283.81624999999997,
+          "storage_forward_counter_delta_kwh": 300.0,
+          "liquid_consume_integral_kwh": 2.412105069444445,
+          "temperature_unmatched": 0,
+          "liquid_unmatched": 69
+        },
+        "discharge2": {
+          "label": "第二次放电",
+          "kind": "discharge",
+          "cycle": 2,
+          "start": "2026-11-19T13:59:47",
+          "end": "2026-11-19T15:51:25",
+          "samples": 6241,
+          "storage_abs_integral_kwh": 251.0929166666666,
+          "storage_forward_counter_delta_kwh": 0.0,
+          "liquid_consume_integral_kwh": 2.3990968749999997,
+          "temperature_unmatched": 0,
+          "liquid_unmatched": 52
+        },
+        "charge2": {
+          "label": "第二次充电",
+          "kind": "charge",
+          "cycle": 2,
+          "start": "2026-11-19T16:02:05",
+          "end": "2026-11-19T18:05:45",
+          "samples": 6956,
+          "storage_abs_integral_kwh": 284.35375,
+          "storage_forward_counter_delta_kwh": 270.0,
+          "liquid_consume_integral_kwh": 2.7702225694444444,
+          "temperature_unmatched": 0,
+          "liquid_unmatched": 43
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "days": {
+    "2026-11-25": {
+      "windows": 143,
+      "cutoff": "2026-11-25 17:07:29.205629717",
+      "last_window_seconds": 88.205629,
+      "valid_windows": {
+        "电芯最高温均值_C": 143,
+        "电池进水温均值_C": 60,
+        "压缩机平均转速_rpm": 60,
+        "液冷耗电_kWh": 143
+      },
+      "visible_liquid_energy_kwh": 2.306215981891877,
+      "png_dimensions": [
+        3260,
+        1998
+      ],
+      "svg_parsed": true
+    },
+    "2026-11-26": {
+      "windows": 185,
+      "cutoff": "2026-11-26 19:13:12.203228198",
+      "last_window_seconds": 174.203228,
+      "valid_windows": {
+        "电芯最高温均值_C": 185,
+        "电池进水温均值_C": 176,
+        "压缩机平均转速_rpm": 176,
+        "液冷耗电_kWh": 185
+      },
+      "visible_liquid_energy_kwh": 8.076794974517226,
+      "png_dimensions": [
+        3260,
+        1998
+      ],
+      "svg_parsed": true
+    }
+  },
+  "source_hashes_unchanged": true
+}

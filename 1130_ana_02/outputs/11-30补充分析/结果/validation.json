@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "days": [
+    25,
+    26,
+    27,
+    30
+  ],
+  "figures": {
+    "2026-11-27": {
+      "three_minute_windows": 115,
+      "compressor_seconds": 19729,
+      "cutoff": "2026-11-27 15:27:22.138148062"
+    },
+    "2026-11-30": {
+      "three_minute_windows": 109,
+      "compressor_seconds": 19309,
+      "cutoff": "2026-11-30 15:02:48.137938368"
+    }
+  },
+  "qualified_energy_kwh": {
+    "2026-11-25": null,
+    "2026-11-26": 8.205045946726226,
+    "2026-11-27": null,
+    "2026-11-30": 4.586033741617227
+  }
+}

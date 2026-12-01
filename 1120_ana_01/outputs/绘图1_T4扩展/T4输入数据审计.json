@@ -1,0 +1,207 @@
+{
+  "audit_date": "2026-11-23",
+  "direction_correction": {
+    "corrected_at": "2026-11-24",
+    "confirmed_sequence": ["discharge1", "charge1", "discharge2", "charge2"],
+    "power_sign": "negative=discharge; positive=charge",
+    "note": "stage labels and direction-dependent audit fields corrected; raw-data quality evidence and source hashes retained"
+  },
+  "source_policy": {
+    "source_root": "D:/AI_Battery_Thermal/thermal/data/26-11-20测试数据_raw",
+    "source_files_read_only": true,
+    "ignored_root": "D:/AI_Battery_Thermal/thermal/pick_data",
+    "bms_timezone": "UTC converted to Asia/Shanghai",
+    "meter_and_liquid_timezone": "Asia/Shanghai local time",
+    "alignment_tolerance_seconds": 0.6,
+    "integration": "trapezoidal integration on original timestamps"
+  },
+  "source_files": [
+    {
+      "name": "T4_20261120095628.csv",
+      "bytes": 199708012,
+      "sha256": "D21A87DCE5AAE90C31BDA76BEAA9F9C16D1B3CB1009BCD1DA033E3768631E5B4"
+    },
+    {
+      "name": "T4ems.bms_261120182441.csv",
+      "bytes": 1509667,
+      "sha256": "6E7F5739D01205B903D44858D1AE53FE5FFF05420CE38EA488A5B3A6F90478A1"
+    },
+    {
+      "name": "T4ems.bmsSingle_261120182324.csv",
+      "bytes": 144209478,
+      "sha256": "9B4F2C7A6425592254DCEA55CFC17F54F3AEF51181458E8A18439400C276D486"
+    },
+    {
+      "name": "T4meter-power-record.csv",
+      "bytes": 12667382,
+      "sha256": "66111BF815F1665694B458FFA6CC343C89F123E1A8E7585E7DD4D19CD0C064DE"
+    }
+  ],
+  "meter": {
+    "required_header_present": true,
+    "whole_file_rows": 211578,
+    "malformed_rows": 3,
+    "target_numeric_invalid_rows": 0,
+    "nul_removed_in_memory": 8416,
+    "target_rows_before_aggregation": 30692,
+    "target_rows_after_aggregation": 30692,
+    "duplicate_timestamp_groups": 0,
+    "time_min": "2026-11-20T09:54:23",
+    "time_max": "2026-11-20T18:25:54",
+    "interval_seconds": {
+      "min": 1.0,
+      "p50": 1.0,
+      "p99": 1.0,
+      "max": 1.0
+    }
+  },
+  "bms_single": {
+    "required_header_present": true,
+    "usable_rows": 30038,
+    "invalid_array_rows": 0,
+    "rows_with_less_than_140_valid": 0,
+    "pack_rows_with_less_than_28_valid": [0, 0, 0, 0, 0],
+    "time_min_local": "2026-11-20T09:54:22.124893735",
+    "time_max_local": "2026-11-20T18:14:59.100004944",
+    "interval_seconds": {
+      "min": 0.9630374908447266,
+      "p50": 1.0000064373016357,
+      "p99": 1.0071140670776366,
+      "max": 1.0367155075073242
+    },
+    "temperature_min_c": 21.0,
+    "temperature_max_c": 44.0
+  },
+  "bms_cluster": {
+    "required_header_present": true,
+    "rows": 30038,
+    "duplicate_timestamps": 0,
+    "current_missing": 0,
+    "time_min_local": "2026-11-20T09:54:22.123267646",
+    "time_max_local": "2026-11-20T18:14:59.097350991",
+    "current_min_a": -192.29999999999995,
+    "current_max_a": 172.5
+  },
+  "liquid": {
+    "required_header_present": true,
+    "rows": 737664,
+    "time_min": "2026-11-20T09:56:30.916900",
+    "time_max": "2026-11-20T18:19:40.629400",
+    "missing": {
+      "water_in_c": 1,
+      "water_out_c": 2,
+      "compressor_rpm": 12
+    },
+    "interval_seconds": {
+      "min": 0.003499746322631836,
+      "p50": 0.009999990463256836,
+      "p99": 0.6399998664855957,
+      "max": 4.60479998588562,
+      "over_2_1_seconds": 45
+    }
+  },
+  "alignment": {
+    "master_rows": 30692,
+    "temperature_unmatched": 655,
+    "liquid_unmatched": 810,
+    "unmatched_policy": "retain NaN; do not interpolate across NaN or gaps longer than 2.1 seconds"
+  },
+  "stages": {
+    "discharge1": {
+      "start": "2026-11-20T09:57:57",
+      "end": "2026-11-20T11:48:53",
+      "samples": 6657,
+      "storage_abs_integral_kwh": 249.53458333333327,
+      "storage_forward_counter_delta_kwh": 0.0,
+      "liquid_consume_integral_kwh": 1.4316459722222223,
+      "temperature_unmatched": 0,
+      "liquid_unmatched": 57,
+      "opposite_sign_power_rows": 0,
+      "temp_mean_start_c": 24.38571428571429,
+      "temp_mean_end_c": 38.20714285714286,
+      "temp_max_peak_c": 41.0,
+      "temp_delta_peak_c": 5.0
+    },
+    "charge1": {
+      "start": "2026-11-20T12:03:53",
+      "end": "2026-11-20T14:07:17",
+      "samples": 7405,
+      "storage_abs_integral_kwh": 283.74,
+      "storage_forward_counter_delta_kwh": 270.0,
+      "liquid_consume_integral_kwh": 2.3407833333333334,
+      "temperature_unmatched": 0,
+      "liquid_unmatched": 64,
+      "opposite_sign_power_rows": 0,
+      "temp_mean_start_c": 35.15,
+      "temp_mean_end_c": 39.02142857142858,
+      "temp_max_peak_c": 41.0,
+      "temp_delta_peak_c": 4.0
+    },
+    "discharge2": {
+      "start": "2026-11-20T14:07:31",
+      "end": "2026-11-20T15:59:17",
+      "samples": 6707,
+      "storage_abs_integral_kwh": 251.3945833333333,
+      "storage_forward_counter_delta_kwh": 0.0,
+      "liquid_consume_integral_kwh": 2.3007079166666666,
+      "temperature_unmatched": 0,
+      "liquid_unmatched": 60,
+      "opposite_sign_power_rows": 0,
+      "temp_mean_start_c": 39.02857142857143,
+      "temp_mean_end_c": 40.45714285714286,
+      "temp_max_peak_c": 43.0,
+      "temp_delta_peak_c": 5.0
+    },
+    "charge2": {
+      "start": "2026-11-20T16:15:15",
+      "end": "2026-11-20T18:18:43",
+      "samples": 7409,
+      "storage_abs_integral_kwh": 283.8979166666667,
+      "storage_forward_counter_delta_kwh": 300.0,
+      "liquid_consume_integral_kwh": 2.5136475000000003,
+      "temperature_unmatched": 224,
+      "liquid_unmatched": 89,
+      "opposite_sign_power_rows": 0,
+      "bms_covers_stage_end": false,
+      "temp_mean_start_c": 36.77857142857143,
+      "temp_mean_last_available_c": 39.328571428571436,
+      "temp_max_peak_c": 42.0,
+      "temp_delta_peak_c": 5.0
+    }
+  },
+  "preliminary_descriptive_checks": {
+    "discharge2_starts_hotter_than_discharge1_mean_c": true,
+    "discharge_start_mean_difference_c": 14.64285714285714,
+    "all_available_bms_pack_mean_c": {
+      "PACK1": 36.16475321735327,
+      "PACK2": 36.10965752903466,
+      "PACK3": 36.15111097371901,
+      "PACK4": 36.67356824213141,
+      "PACK5": 37.00996356995425
+    },
+    "available_data_rank_top_two": ["PACK5", "PACK4"],
+    "interpretation": "preliminary descriptive check only; final observation requires generated figures and does not establish control causality"
+  },
+  "legacy_regression_baseline": {
+    "validator_expect_all": "passed before code changes",
+    "script_sha256": {
+      "thermal_round1_data.py": "391EED1348EB624D3B82DBC85CE42808C6191C35D5F6A8C1BDBAA7E87BC4ACA6",
+      "plot_thermal_round1.py": "BBBFA7CB2F09D681F40331A06D94AC93EC7D095AE6BF9171F6126D49C3CF9B81",
+      "validate_thermal_round1.py": "41F7A10237489246DB6FCE2246787A6B83606F09D5336E946F857014F7B7F4DC"
+    },
+    "accepted_figure_sha256": {
+      "T2_2026-11-18_分PACK温度图.png": "4F2AD2BFFE40BB44FA6EB918BC3D82DD1C76BA944051B2210CB82BED639F286B",
+      "T2_2026-11-18_分PACK温度图.svg": "3C6BB24716B695004FB285571522FFB329561978D606762FB3386E283DBB52F0",
+      "T2_2026-11-18_运行全景图.png": "A520CEF252433CB8A0B2CF964F29301A769D9F31850FE5DEC97D671D12F89213",
+      "T2_2026-11-18_运行全景图.svg": "F68B63DEE40D8D82A7832DC20E570B3F85DF69B0586601B66C195C16246FD916",
+      "T2_T3_四次充电对比图.png": "9645E0B02BFEA379136260D90F50995B3D7BFCF805B588FED41928BC621445CD",
+      "T2_T3_四次充电对比图.svg": "B2B81FA64FCECF4ACADB37E5F32685AE1932F3BBCC5538C3039010ABA679F5BA",
+      "T2_T3_四次放电对比图.png": "080C2D502BF46D91BA1A87268600F4392530F0B711323FAE0089A9CEE0900D48",
+      "T2_T3_四次放电对比图.svg": "BD617B7B62A9A991E964E78AD60BD91B4CD62FFDC49170E18C84DDCBDA7505A5",
+      "T3_2026-11-19_分PACK温度图.png": "66B1A19E871C93B4D6A4353BB8769CAEF126A426B6D6CC37A9884E802EB5DD25",
+      "T3_2026-11-19_分PACK温度图.svg": "3023837F1D05C99CEE97619E3F1EB09B4CB87F030BC727C7C384CD7522412246",
+      "T3_2026-11-19_运行全景图.png": "D9BBDCBC8AA9BBBEAEE9D52366258BBC423178751ED0212DE682350C0F2103F6",
+      "T3_2026-11-19_运行全景图.svg": "E50F123D6199B44C9594AAD43DB9B086BA798B5CC999804631973F7F5FB15606"
+    }
+  }
+}

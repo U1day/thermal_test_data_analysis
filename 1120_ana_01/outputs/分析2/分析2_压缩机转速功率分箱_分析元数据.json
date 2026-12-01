@@ -1,0 +1,190 @@
+{
+  "binning": {
+    "method": "actual_level",
+    "levels": [
+      0,
+      500,
+      900,
+      950,
+      1000,
+      1050,
+      1100,
+      1150,
+      1200,
+      1250,
+      1300,
+      1350,
+      1400,
+      1450,
+      1500,
+      1550,
+      1600,
+      1650,
+      1700,
+      1750,
+      1800,
+      1850,
+      1900,
+      1950,
+      2000,
+      2050,
+      2100,
+      2150,
+      2200,
+      2250,
+      2300
+    ],
+    "near_50rpm_ratio": 1.0,
+    "actual_level_count": 31
+  },
+  "lag_analysis": {
+    "definition": "positive lag pairs rpm(t) with power(t+lag)",
+    "scan": [
+      {
+        "lag_s": -10,
+        "sample_count": 80332,
+        "correlation": 0.9908146149253024
+      },
+      {
+        "lag_s": -9,
+        "sample_count": 80308,
+        "correlation": 0.990912455841887
+      },
+      {
+        "lag_s": -8,
+        "sample_count": 80348,
+        "correlation": 0.9910201069965086
+      },
+      {
+        "lag_s": -7,
+        "sample_count": 80338,
+        "correlation": 0.9911211115669817
+      },
+      {
+        "lag_s": -6,
+        "sample_count": 80371,
+        "correlation": 0.9912082126825547
+      },
+      {
+        "lag_s": -5,
+        "sample_count": 80339,
+        "correlation": 0.9912999957100618
+      },
+      {
+        "lag_s": -4,
+        "sample_count": 80380,
+        "correlation": 0.9913860799664587
+      },
+      {
+        "lag_s": -3,
+        "sample_count": 80372,
+        "correlation": 0.9914569666001801
+      },
+      {
+        "lag_s": -2,
+        "sample_count": 80444,
+        "correlation": 0.9915203568607595
+      },
+      {
+        "lag_s": -1,
+        "sample_count": 80299,
+        "correlation": 0.9915826486834128
+      },
+      {
+        "lag_s": 0,
+        "sample_count": 82054,
+        "correlation": 0.9916719697050901
+      },
+      {
+        "lag_s": 1,
+        "sample_count": 80296,
+        "correlation": 0.9916880815100669
+      },
+      {
+        "lag_s": 2,
+        "sample_count": 80448,
+        "correlation": 0.9917442548707185
+      },
+      {
+        "lag_s": 3,
+        "sample_count": 80369,
+        "correlation": 0.9918006366729567
+      },
+      {
+        "lag_s": 4,
+        "sample_count": 80380,
+        "correlation": 0.991863587478806
+      },
+      {
+        "lag_s": 5,
+        "sample_count": 80343,
+        "correlation": 0.9919382040970817
+      },
+      {
+        "lag_s": 6,
+        "sample_count": 80370,
+        "correlation": 0.9920181221266187
+      },
+      {
+        "lag_s": 7,
+        "sample_count": 80337,
+        "correlation": 0.9920941174028453
+      },
+      {
+        "lag_s": 8,
+        "sample_count": 80344,
+        "correlation": 0.9921980939381309
+      },
+      {
+        "lag_s": 9,
+        "sample_count": 80296,
+        "correlation": 0.9922986548132389
+      },
+      {
+        "lag_s": 10,
+        "sample_count": 80329,
+        "correlation": 0.9923466813002947
+      }
+    ],
+    "zero_lag_correlation": 0.9916719697050901,
+    "best_lag_s": 10,
+    "best_correlation": 0.9923466813002947,
+    "best_improvement_over_zero": 0.0006747115952046023,
+    "applied_lag_s": 0,
+    "application_rule": "apply only if improvement >= 0.002 and optimum is not scan boundary"
+  },
+  "stable_sample_rule": {
+    "history_seconds": 30.0,
+    "max_gap_seconds": 2.1,
+    "compressor": "same actual 50 rpm level",
+    "battery_and_fans": "same request after rounding to 0.1 percentage point",
+    "pcs_pump": "same actual feedback after rounding to 1 percentage point; tolerates 90/90.4 jitter"
+  },
+  "sample_counts": {
+    "all_rows": 82054,
+    "all_valid_rows": 82054,
+    "stable30s_valid_rows": 2158
+  },
+  "classified_totals": {
+    "all": {
+      "duration_s": 84211.0,
+      "liquid_energy_kwh": 26.98264562500003
+    },
+    "stable30s": {
+      "duration_s": 2082.0,
+      "liquid_energy_kwh": 0.42239402777777807
+    }
+  },
+  "interval_allocation_rule": "same-bin adjacent endpoints receive the full interval; a transition interval splits duration and trapezoidal liquid energy 50/50 between endpoint bins",
+  "zero_rpm_baseline": {
+    "mode_state": [
+      0.0,
+      0.0,
+      0.0,
+      90.0
+    ],
+    "mode_share": 0.5659340659340659,
+    "mode_duration_s": 630.0,
+    "liquid_power_median_kw": 0.094
+  }
+}

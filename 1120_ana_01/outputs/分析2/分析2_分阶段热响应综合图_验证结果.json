@@ -1,0 +1,39 @@
+{
+  "actual_input": "D:\\AI_Battery_Thermal\\thermal\\1120_ana_01\\outputs\\分析2\\分析2_三天十二阶段指标总表.csv",
+  "input_rows": 12,
+  "unique_keys": 12,
+  "known_missing_p100": [
+    {
+      "day_code": "T4",
+      "stage_key": "charge2"
+    }
+  ],
+  "figures": {
+    "分析2_两循环分阶段热响应综合图": {
+      "png_bytes": 1058012,
+      "svg_bytes": 133678,
+      "png_size": [
+        3440,
+        3259
+      ],
+      "grayscale_extrema": [
+        0,
+        255
+      ],
+      "required_chinese_text_present": true
+    },
+    "分析2_第二循环分阶段热响应综合图": {
+      "png_bytes": 944382,
+      "svg_bytes": 103801,
+      "png_size": [
+        3440,
+        3259
+      ],
+      "grayscale_extrema": [
+        0,
+        255
+      ],
+      "required_chinese_text_present": true
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "status": "passed",
+  "csv": {
+    "path": "D:\\AI_Battery_Thermal\\thermal\\1120_ana_01\\outputs\\分析2\\分析2_三分钟聚合统计.csv",
+    "bytes": 152514,
+    "rows": 492,
+    "columns": 21
+  },
+  "days": {
+    "T2": {
+      "windows": 161,
+      "elapsed_last_mid_h": 8.025,
+      "temperature_missing_points": 0,
+      "inlet_missing_points": 0,
+      "rpm_missing_points": 0,
+      "energy_missing_points": 0,
+      "liquid_energy_sum_kwh": 9.946901249999993,
+      "figure_csv": {
+        "path": "D:\\AI_Battery_Thermal\\thermal\\1120_ana_01\\outputs\\分析2\\分析2_T2_三分钟热响应与液冷耗电图.csv",
+        "bytes": 50524,
+        "rows": 161,
+        "columns": 21
+      }
+    },
+    "T3": {
+      "windows": 165,
+      "elapsed_last_mid_h": 8.225,
+      "temperature_missing_points": 0,
+      "inlet_missing_points": 0,
+      "rpm_missing_points": 0,
+      "energy_missing_points": 0,
+      "liquid_energy_sum_kwh": 9.439762083333324,
+      "figure_csv": {
+        "path": "D:\\AI_Battery_Thermal\\thermal\\1120_ana_01\\outputs\\分析2\\分析2_T3_三分钟热响应与液冷耗电图.csv",
+        "bytes": 51190,
+        "rows": 165,
+        "columns": 21
+      }
+    },
+    "T4": {
+      "windows": 166,
+      "elapsed_last_mid_h": 8.275,
+      "temperature_missing_points": 1,
+      "inlet_missing_points": 0,
+      "rpm_missing_points": 0,
+      "energy_missing_points": 0,
+      "liquid_energy_sum_kwh": 9.19346916666666,
+      "figure_csv": {
+        "path": "D:\\AI_Battery_Thermal\\thermal\\1120_ana_01\\outputs\\分析2\\分析2_T4_三分钟热响应与液冷耗电图.csv",
+        "bytes": 51566,
+        "rows": 166,
+        "columns": 21
+      }
+    }
+  },
+  "figures": {
+    "分析2_T2_三分钟热响应与液冷耗电图": {
+      "png_bytes": 393295,
+      "svg_bytes": 139279,
+      "png_size": [
+        3260,
+        1998
+      ],
+      "grayscale_extrema": [
+        0,
+        255
+      ],
+      "required_chinese_text_present": true
+    },
+    "分析2_T3_三分钟热响应与液冷耗电图": {
+      "png_bytes": 404418,
+      "svg_bytes": 141981,
+      "png_size": [
+        3260,
+        1998
+      ],
+      "grayscale_extrema": [
+        0,
+        255
+      ],
+      "required_chinese_text_present": true
+    },
+    "分析2_T4_三分钟热响应与液冷耗电图": {
+      "png_bytes": 408420,
+      "svg_bytes": 142699,
+      "png_size": [
+        3260,
+        1998
+      ],
+      "grayscale_extrema": [
+        0,
+        255
+      ],
+      "required_chinese_text_present": true
+    }
+  }
+}

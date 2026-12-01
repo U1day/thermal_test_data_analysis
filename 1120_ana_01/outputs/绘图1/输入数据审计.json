@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-11-20T16:17:23+08:00",
+  "direction_correction": {
+    "corrected_at": "2026-11-24",
+    "confirmed_sequence": ["discharge1", "charge1", "discharge2", "charge2"],
+    "power_sign": "negative=discharge; positive=charge",
+    "note": "stage labels and direction-dependent audit fields corrected; raw-data quality evidence and source hashes retained"
+  },
+  "scope": "2026-11-18 T2 and 2026-11-19 T3 first-round thermal plots",
+  "source_policy": {
+    "source_root": "D:/AI_Battery_Thermal/thermal/data",
+    "ignored_root": "D:/AI_Battery_Thermal/thermal/pick_data",
+    "source_files_read_only": true,
+    "meter_nul_handling": "remove field-level NUL only in memory; never write back",
+    "timezone": {
+      "liquid_and_meter": "Asia/Shanghai local time",
+      "bms_source": "UTC",
+      "bms_target": "Asia/Shanghai, UTC+08:00"
+    }
+  },
+  "source_files": [
+    {
+      "id": "T2_liquid",
+      "path": "D:/AI_Battery_Thermal/thermal/data/26-11-18测试数据_raw/T2_20261118101333.csv",
+      "bytes": 195509923,
+      "last_write_time": "2026-11-19 09:27:52",
+      "sha256": "16F5D58BA71F9F1A6932D38D1A40328DF728BB64471378971339F09D8250CA41"
+    },
+    {
+      "id": "T2_bms",
+      "path": "D:/AI_Battery_Thermal/thermal/data/26-11-18测试数据_raw/T2ems.bms_261119120642.csv",
+      "bytes": 1502671,
+      "last_write_time": "2026-11-19 12:30:20",
+      "sha256": "0FCCC75893F2F49E6361657D847037D3ACDF087891AED16C27F9AEB52CEB58CA"
+    },
+    {
+      "id": "T2_single",
+      "path": "D:/AI_Battery_Thermal/thermal/data/26-11-18测试数据_raw/T2ems.bmsSingle_261119115945.csv",
+      "bytes": 144247202,
+      "last_write_time": "2026-11-19 12:30:50",
+      "sha256": "02BDA6B7A4E8242DDB4A054D02D9EED5CD1392981CD4228BE460F724E500CCC3"
+    },
+    {
+      "id": "T2_meter",
+      "path": "D:/AI_Battery_Thermal/thermal/data/26-11-18测试数据_raw/T2meter-power-record.csv",
+      "bytes": 8194536,
+      "last_write_time": "2026-11-19 09:27:36",
+      "sha256": "F3EEA207A99C8C7CB309B2E99CBB5EFD7E44BD5B65964DC263C42C0D4990895A"
+    },
+    {
+      "id": "T3_liquid",
+      "path": "D:/AI_Battery_Thermal/thermal/data/26-11-19测试数据_raw/T3_20261119094935.csv",
+      "bytes": 197740706,
+      "last_write_time": "2026-11-20 09:16:58",
+      "sha256": "85620A339E588920C8C8E778A9E147486A83F01AA5C9E85B056B429CE538E297"
+    },
+    {
+      "id": "T3_bms",
+      "path": "D:/AI_Battery_Thermal/thermal/data/26-11-19测试数据_raw/T3ems.bms_261119181426.csv",
+      "bytes": 1512296,
+      "last_write_time": "2026-11-20 09:16:39",
+      "sha256": "5415AE44C8A7E09D6002F878ADD25810A6FC8434231D33DC7EADCD2D1AE8ADF1"
+    },
+    {
+      "id": "T3_single",
+      "path": "D:/AI_Battery_Thermal/thermal/data/26-11-19测试数据_raw/T3ems.bmsSingle_261119181259.csv",
+      "bytes": 144793673,
+      "last_write_time": "2026-11-20 09:16:51",
+      "sha256": "6E97003CB693C2C22B8D58A111FB8C2E731A63ACB505280DCB9AD5612F3047BF"
+    },
+    {
+      "id": "T3_meter",
+      "path": "D:/AI_Battery_Thermal/thermal/data/26-11-19测试数据_raw/T3meter-power-record.csv",
+      "bytes": 10522019,
+      "last_write_time": "2026-11-20 09:16:42",
+      "sha256": "DF5A3A7E2D75C0D00DBD901E9DFF56FCCA5FD86950333695E3B2625F36CAB70F"
+    }
+  ],
+  "data_quality": {
+    "T2": {
+      "liquid": {
+        "rows": 722174,
+        "time_range_local": ["2026-11-18 10:13:35.956900", "2026-11-18 18:25:21.520000"],
+        "interval_seconds": {"min": 0.0035, "median": 0.01, "p95": 0.1049, "max": 4.4899},
+        "duplicate_timestamps": 0,
+        "backward_timestamps": 0,
+        "gaps_gt_2s": 264,
+        "missing_relevant_fields": {"sGlTm_T_BattInT": 1, "sGlTm_T_BattOutT": 2, "sGITM_r_CmprSpd": 12}
+      },
+      "bms_single": {
+        "rows": 30000,
+        "time_range_local_after_utc_conversion": ["2026-11-18 10:20:00.586074", "2026-11-18 18:39:59.587485"],
+        "interval_seconds": {"min": 0.970931, "median": 0.999996, "p95": 1.004324, "max": 1.029569},
+        "duplicate_timestamps": 0,
+        "backward_timestamps": 0,
+        "signalTemp_array_length": {"140": 30000},
+        "valid_signalTemp_count": {"140": 30000},
+        "temperature_range_celsius": [24.0, 44.0],
+        "pack_rows_with_less_than_28_valid": [0, 0, 0, 0, 0]
+      },
+      "meter": {
+        "whole_file_rows": 139295,
+        "whole_file_time_range": ["2026-11-10 14:43:11", "2026-11-18 18:29:09"],
+        "target_day_rows": 29986,
+        "target_day_time_range": ["2026-11-18 10:09:24", "2026-11-18 18:29:09"],
+        "target_day_duplicate_timestamps": 0,
+        "target_day_max_gap_seconds": 1.0,
+        "target_day_missing_fields": 0,
+        "nul_characters_removed_in_memory_whole_file": 7870,
+        "malformed_rows_whole_file": 2,
+        "malformed_rows_dates": ["2026-11-11", "2026-11-12"]
+      }
+    },
+    "T3": {
+      "liquid": {
+        "rows": 730828,
+        "time_range_local": ["2026-11-19 09:49:37.561200", "2026-11-19 18:06:26.268400"],
+        "interval_seconds": {"min": 0.0035, "median": 0.01, "p95": 0.105, "max": 4.1049},
+        "duplicate_timestamps": 0,
+        "backward_timestamps": 0,
+        "gaps_gt_2s": 236,
+        "missing_relevant_fields": {"sGlTm_T_BattInT": 1, "sGlTm_T_BattOutT": 2, "sGITM_r_CmprSpd": 12}
+      },
+      "bms_single": {
+        "rows": 30132,
+        "time_range_local_after_utc_conversion": ["2026-11-19 09:47:48.019910", "2026-11-19 18:09:59.007352"],
+        "interval_seconds": {"min": 0.932038, "median": 0.999991, "p95": 1.004861, "max": 1.069157},
+        "duplicate_timestamps": 0,
+        "backward_timestamps": 0,
+        "signalTemp_array_length": {"140": 30132},
+        "valid_signalTemp_count": {"140": 30132},
+        "temperature_range_celsius": [21.0, 44.0],
+        "pack_rows_with_less_than_28_valid": [0, 0, 0, 0, 0]
+      },
+      "meter": {
+        "whole_file_rows": 176930,
+        "whole_file_time_range": ["2026-11-10 14:43:11", "2026-11-19 18:10:40"],
+        "target_day_rows_before_aggregation": 30173,
+        "target_day_unique_timestamps": 28312,
+        "target_day_duplicate_timestamps": 1861,
+        "duplicate_groups_identical": 672,
+        "duplicate_groups_conflicting_in_instantaneous_fields": 1189,
+        "max_duplicate_multiplicity": 2,
+        "max_within_timestamp_difference": {"AC箱有功功率_kW": 0.9, "AC箱正向有功电能_kWh": 0.6, "储能有功功率_kW": 0.0, "储能正向有功电能_kWh": 0.0, "液冷机有功功率_kW": 0.57, "液冷机正向有功电能_kWh": 0.0},
+        "target_day_max_gap_seconds_after_aggregation": 2.0,
+        "target_day_missing_fields": 0,
+        "nul_characters_removed_in_memory_whole_file": 8416,
+        "malformed_rows_whole_file": 2,
+        "malformed_rows_dates": ["2026-11-11", "2026-11-12"]
+      }
+    }
+  },
+  "confirmed_pack_mapping": {
+    "PACK1": "signalTemp[0:28]",
+    "PACK2": "signalTemp[28:56]",
+    "PACK3": "signalTemp[56:84]",
+    "PACK4": "signalTemp[84:112]",
+    "PACK5": "signalTemp[112:140]",
+    "source": "user-confirmed mapping in task request"
+  },
+  "alignment_validation": {
+    "master_axis": "meter timestamps after same-second aggregation",
+    "method": "nearest timestamp",
+    "tolerance_seconds": 0.6,
+    "no_extrapolation": true,
+    "T2": {
+      "single_unmatched_by_stage": {"discharge1": 17, "charge1": 0, "discharge2": 0, "charge2": 0},
+      "single_median_distance_seconds": 0.4138,
+      "liquid_unmatched_by_stage": {"discharge1": 67, "charge1": 73, "discharge2": 45, "charge2": 70},
+      "liquid_median_distance_seconds_range": [0.0417, 0.0545]
+    },
+    "T3": {
+      "single_unmatched_by_stage": {"discharge1": 0, "charge1": 0, "discharge2": 0, "charge2": 0},
+      "single_median_distance_seconds_range": [0.006406, 0.006503],
+      "liquid_unmatched_by_stage": {"discharge1": 35, "charge1": 69, "discharge2": 52, "charge2": 43},
+      "liquid_median_distance_seconds_range": [0.0412, 0.0532]
+    },
+    "unmatched_policy": "retain NaN and visible line breaks; do not silently interpolate across source gaps"
+  },
+  "stage_calculation_validation": {
+    "power_sign_check": "all eight stages have zero opposite-sign samples; each has one zero-power boundary sample",
+    "integration": "trapezoidal integration using original timestamps; kW multiplied by elapsed hours gives kWh",
+    "T2": {
+      "discharge1": {"storage_abs_integral_kWh": 249.1562, "storage_forward_counter_delta_kWh": 0.0, "liquid_consume_integral_kWh": 1.5840, "liquid_forward_counter_delta_kWh": 0.0},
+      "charge1": {"storage_abs_integral_kWh": 283.9704, "storage_forward_counter_delta_kWh": 300.0, "liquid_consume_integral_kWh": 2.6730, "liquid_forward_counter_delta_kWh": 0.0},
+      "discharge2": {"storage_abs_integral_kWh": 251.0196, "storage_forward_counter_delta_kWh": 0.0, "liquid_consume_integral_kWh": 2.5161, "liquid_forward_counter_delta_kWh": 0.0},
+      "charge2": {"storage_abs_integral_kWh": 284.4287, "storage_forward_counter_delta_kWh": 270.0, "liquid_consume_integral_kWh": 2.8430, "liquid_forward_counter_delta_kWh": 0.0}
+    },
+    "T3": {
+      "discharge1": {"storage_abs_integral_kWh": 249.3887, "storage_forward_counter_delta_kWh": 0.0, "liquid_consume_integral_kWh": 1.2977, "liquid_forward_counter_delta_kWh": 0.0},
+      "charge1": {"storage_abs_integral_kWh": 283.8162, "storage_forward_counter_delta_kWh": 300.0, "liquid_consume_integral_kWh": 2.4121, "liquid_forward_counter_delta_kWh": 0.0},
+      "discharge2": {"storage_abs_integral_kWh": 251.0929, "storage_forward_counter_delta_kWh": 0.0, "liquid_consume_integral_kWh": 2.3991, "liquid_forward_counter_delta_kWh": 0.0},
+      "charge2": {"storage_abs_integral_kWh": 284.3537, "storage_forward_counter_delta_kWh": 270.0, "liquid_consume_integral_kWh": 2.7702, "liquid_forward_counter_delta_kWh": 0.0}
+    },
+    "counter_interpretation": "storage forward counter is coarse and only useful as a charge cross-check; liquid forward counter is constant at 0.96 kWh in the target periods and cannot validate stage liquid consumption"
+  },
+  "step_01_conclusion": {
+    "status": "passed_with_documented_data_limitations",
+    "blocking_issue": false,
+    "approved_for_step_02": true,
+    "conditions": [
+      "preserve T2 discharge1 initial temperature gap instead of extrapolating",
+      "aggregate T3 duplicate-second instantaneous fields by mean before alignment and integration",
+      "retain unmatched points as NaN",
+      "use original timestamps for all energy integration",
+      "do not call cumulative energy ratio measured SOC",
+      "record source SHA-256 again after final execution"
+    ]
+  }
+}
